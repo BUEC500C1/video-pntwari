@@ -1,5 +1,5 @@
 requests>=2.7.0
-pytest==4.6.1
+pytest==9.0.3
 ffmpeg
 tweepy
 pillow
